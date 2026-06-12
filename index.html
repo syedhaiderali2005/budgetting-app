@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>budgetting app</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+</head>
+
+<body>
+
+    <div class="budget-app">
+
+        <!-- Top Section -->
+        <div class="top-section">
+
+            <!-- Budget -->
+            <div class="card">
+                <h2>Budget</h2>
+
+                <input type="number" id="budgetInput" placeholder="Enter Total Amount">
+
+                <button id="budgetBtn">Set Budget</button>
+            </div>
+
+            <!-- Expense -->
+            <div class="card">
+                <h2>Expenses</h2>
+
+                <input type="text" id="titleInput" placeholder="Enter Title of Product">
+
+                <input type="number" id="amountInput" placeholder="Enter Cost of Product">
+
+                <button id="expenseBtn">Check Amount</button>
+            </div>
+
+        </div>
+
+        <!-- Summary -->
+        <div class="summary">
+
+            <div class="summary-box">
+                <h3>Total Budget</h3>
+                <span id="totalBudget">0</span>
+            </div>
+
+            <div class="summary-box">
+                <h3>Expenses</h3>
+                <span id="totalExpense">0</span>
+            </div>
+
+            <div class="summary-box">
+                <h3>Balance</h3>
+                <span id="balance">0</span>
+            </div>
+
+        </div>
+
+        <!-- Expense List -->
+        <div class="expense-wrapper">
+
+            <h2>Expense List</h2>
+
+            <div id="expenseList"></div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
